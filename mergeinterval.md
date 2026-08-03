@@ -308,17 +308,18 @@ Need active intervals?
 
 # Cheat Sheet
 
-  Interview Question      Immediate Thought
-  ----------------------- ----------------------
-  Merge Intervals         Sort by Start
-  Insert Interval         Merge
-  Meeting Rooms           Min Heap
-  Platforms               Two Pointers
-  Remove Overlap          Sort by End
-  Maximum Meetings        Earliest Finish
-  Employee Free Time      Merge → Gap
-  Peak Concurrent Users   Line Sweep
-  Calendar Booking        Line Sweep / TreeMap
+ | If interviewer says...    | Think immediately                    |
+| ------------------------- | ------------------------------------ |
+| Merge overlapping         | Sort by start                        |
+| Insert interval           | Merge                                |
+| Meeting rooms             | Min Heap                             |
+| Platforms                 | Two pointers                         |
+| Remove overlaps           | Sort by end                          |
+| Schedule maximum meetings | Earliest finish time                 |
+| Employee free time        | Merge → gaps                         |
+| Peak concurrency          | Line sweep                           |
+| Max active sessions       | Events (+1/-1)                       |
+| Calendar booking          | TreeMap / Line sweep / Interval Tree |
 
 ------------------------------------------------------------------------
 
